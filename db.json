@@ -1,0 +1,109 @@
+{
+  "results": {
+    "hierarchical": {
+      "items": [
+        {
+          "pass": {
+            "pass_id": "PASS_001",
+            "online_timestamp": 1698765432000,
+            "direction": "NORTH",
+            "train_status": "REVENUE",
+            "avg_speed": 65.5,
+            "min_speed": 60.2,
+            "max_speed": 70.8,
+            "enabled": true,
+            "created": "2025-10-31T10:15:32Z",
+            "modified": "2025-10-31T10:15:32Z"
+          },
+          "site": {
+            "id": "SITE_001",
+            "client_id": "MAINLINE_NORTH",
+            "basic_info": {
+              "name": "North Mainline Station",
+              "description": "Primary inspection site on northern mainline"
+            },
+            "properties": {
+              "project_number": "PRJ-2025-001",
+              "timezone": "Europe/London"
+            },
+            "enabled": true,
+            "created": "2025-01-01T00:00:00Z",
+            "modified": "2025-01-01T00:00:00Z"
+          },
+          "train": {
+            "id": "TRAIN_001",
+            "client_id": "EXPRESS_101",
+            "length_mm": 205000,
+            "train_class": "PASSENGER",
+            "basic_info": {
+              "name": "Express Service 101",
+              "description": "High-speed passenger service"
+            },
+            "version": 1,
+            "inactivated": false,
+            "enabled": true,
+            "created": "2025-01-01T00:00:00Z",
+            "modified": "2025-01-01T00:00:00Z"
+          },
+          "components": [
+            {
+              "vehicle": {
+                "id": "VEHICLE_001",
+                "client_id": "CAR_001",
+                "length_mm": 25000,
+                "vehicle_type": "LOCOMOTIVE",
+                "vehicle_subtype": "ELECTRIC",
+                "vehicle_orientation": "FORWARD",
+                "vehicle_index": 1,
+                "version": 1,
+                "inactivated": false,
+                "enabled": true
+              },
+              "subsystem": {
+                "id": "SUBSYSTEM_001",
+                "client_id": "WHEEL_MONITOR",
+                "type": "WPMS",
+                "basic_info": {
+                  "name": "Wheel Profile Monitoring",
+                  "description": "Wheel wear and profile monitoring system"
+                },
+                "testing": false,
+                "maintenance": {
+                  "last_maintenance": "2025-10-15T00:00:00Z",
+                  "next_maintenance": "2025-11-15T00:00:00Z"
+                },
+                "enabled": true
+              },
+              "measurements": [
+                {
+                  "feature": {
+                    "id": "FEATURE_001",
+                    "name": "Left Wheel",
+                    "type": "WHEEL"
+                  },
+                  "parameters": [
+                    {
+                      "name": "Diameter",
+                      "value": 915.5,
+                      "unit": "mm",
+                      "status": "NORMAL"
+                    },
+                    {
+                      "name": "Flange Height",
+                      "value": 28.3,
+                      "unit": "mm",
+                      "status": "WARNING"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": 1,
+      "offset": -10,
+      "limit": 100
+    }
+  }
+}
